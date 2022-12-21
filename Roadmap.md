@@ -1,16 +1,16 @@
 Critical Capabilities:
 1. Permissions
 Implementation done:
-- API implementation
-- Logic to map server permission to app permission (Tested with 60k permissions)
-- Implemented logic to get permissions from the server
-- Storing permission in the state, and rehydrating.
-- Disallow navigation to pages without permission.
+* API implementation
+* Logic to map server permission to app permission (Tested with 60k permissions)
+* Implemented logic to get permissions from the server
+* Storing permission in the state, and rehydrating.
+* Disallow navigation to pages without permission.
 
 
 Pending:
-- Defining rules [We could define 2-3 rules in Job Manager, once API is rolled out to all instances add app specific]
-- Disallow user to log in if no permission
+* Defining rules [We could define 2-3 rules in Job Manager, once API is rolled out to all instances add app specific]
+* Disallow user to log in if no permission
 
 Plan: 2 applications (namely Job Manager and Threshold Management) - Done by January end.
 
