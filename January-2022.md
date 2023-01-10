@@ -38,5 +38,11 @@ January 2022
 <td>TBD</td>
 </tr>
 
+<tr>
+<td>Hotwax Theme package</td>
+<td>Implementation and application to all the apps</td>
+<td>TBD</td>
+</tr>
+
 
 </table>
